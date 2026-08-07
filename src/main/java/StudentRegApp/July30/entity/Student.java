@@ -1,16 +1,18 @@
-package StudentRegApp.July30.Entity;
+package StudentRegApp.July30.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import lombok.Data;
 
 @Entity
+@Data
 public class Student {
 
     @Id
-    @GeneratedValue()
-    private Long id1;
-    private int id;
+    @GeneratedValue(strategy = GenerationType.AUTO) ///
+    private Long id;
     private String firstName;
     private String lastName;
     private String email;
