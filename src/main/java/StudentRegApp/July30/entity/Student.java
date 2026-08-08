@@ -1,10 +1,10 @@
 package StudentRegApp.July30.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import com.fasterxml.jackson.annotation.JsonFormat;
+import jakarta.persistence.*;
 import lombok.Data;
+
+import java.time.Instant;
 
 @Entity
 @Data
@@ -16,7 +16,14 @@ public class Student {
     private String firstName;
     private String lastName;
     private String email;
+    @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
+    private Instant createDate;
+    @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
+    private Instant updateDate; ///localDate time
 
     // private Course course;
+
+    @OneToOne(cascade = CascadeType.ALL) /// creating/delete/update student and address same time
+    private Address address;
 
 }
