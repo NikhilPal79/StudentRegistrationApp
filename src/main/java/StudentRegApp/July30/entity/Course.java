@@ -1,5 +1,6 @@
 package StudentRegApp.July30.entity;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 import jakarta.persistence.*;
 
 import lombok.Data;
@@ -17,7 +18,9 @@ public class Course {
     @Column(unique = true)
     private String courseName;
     private String description;
+    @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
     private Date creationDate;
+    @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
     private Date updateDate;
 
 }

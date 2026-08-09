@@ -28,7 +28,6 @@ public class StudentController {
         return studentService.create(student);
     }
 
-
     @PutMapping("/student")
     public Student updateStudent(@RequestBody Student student) {
         return studentService.update(student);

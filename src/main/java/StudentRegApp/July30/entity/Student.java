@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import lombok.Data;
 
 import java.time.Instant;
+import java.util.List;
 
 @Entity
 @Data
@@ -21,9 +22,14 @@ public class Student {
     @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
     private Instant updateDate; ///localDate time
 
-    // private Course course;
 
     @OneToOne(cascade = CascadeType.ALL) /// creating/delete/update student and address same time
     private Address address;
+
+    @OneToMany(cascade = CascadeType.ALL)
+    private List<Course> course;
+
+    @ManyToMany(cascade = CascadeType.ALL)
+    private List<Order> order;
 
 }
