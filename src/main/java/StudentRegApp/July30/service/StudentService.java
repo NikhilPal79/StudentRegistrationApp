@@ -1,21 +1,29 @@
 package StudentRegApp.July30.service;
 
+import StudentRegApp.July30.entity.Course;
 import StudentRegApp.July30.entity.Student;
+import StudentRegApp.July30.repo.CourseRepo;
 import StudentRegApp.July30.repo.StudentRepo;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.time.Instant;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
 @Service
 public class StudentService {
 
+    @Autowired
+    private CourseService courseService;
 
     private final StudentRepo studentRepo;
 
-    public StudentService(StudentRepo studentRepo) {
+
+    public StudentService(StudentRepo studentRepo, CourseService courseService) {
         this.studentRepo = studentRepo;
+        this.courseService = courseService;
     }
     /// create student
     public Student create(Student student) {
@@ -24,8 +32,18 @@ public class StudentService {
             throw new IllegalArgumentException("Student cannot be null");
         } else if (student.getFirstName() == null || student.getFirstName().isBlank() || student.getLastName() ==  null) {
             throw  new RuntimeException("Student first and last name cannot be null");
+        }///updating logic
+        List<Course> course = new ArrayList<>();
+        if (student.getCourses().size()!=0){
+            for (Course c : student.getCourses()) {
+                Course course1 = courseService.create(c);
+                course.add(course1);
+            }
         }
+        /// updating date
         student.setCreateDate(Instant.now());
+        student.setUpdateDate(Instant.now());
+
         return studentRepo.save(student);
     }
 
@@ -39,6 +57,7 @@ public class StudentService {
         if (studentOptional.isPresent()) {
             Student student1 = studentOptional.get();
             student1.setEmail(student.getEmail());
+            /// updating date
             student1.setUpdateDate(Instant.now());
             return studentRepo.save(student1);
         }
@@ -58,6 +77,7 @@ public class StudentService {
         return student;
     }
 
+    /// findByID method
     public Student findById(Long id) {
         return studentRepo.findById(id).orElseThrow( () -> new RuntimeException("Student with id " + id + " not found"));
     }

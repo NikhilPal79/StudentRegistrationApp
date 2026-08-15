@@ -22,13 +22,13 @@ public class Student {
     @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
     private Instant updateDate; ///localDate time
 
-    @OneToOne(cascade = CascadeType.ALL) /// creating/delete/update student and address same time
+    @OneToOne(cascade = CascadeType.ALL) /// CASCADE = creating/delete/update student and address same time
     private Address address;
 
-    @OneToMany(cascade = CascadeType.ALL)
-    private List<Course> course;
+    @OneToMany(mappedBy = "student",cascade = CascadeType.DETACH)
+    private List<Course> courses;
 
-    @ManyToMany(cascade = CascadeType.ALL)
-    private List<Order> order;
+    /*@ManyToMany(cascade = CascadeType.ALL)
+    private List<Order> order;*/
 
 }

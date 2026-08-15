@@ -23,4 +23,7 @@ public class Course {
     @JsonFormat(shape = JsonFormat.Shape.STRING,pattern = "yyyy-MM-dd HH:mm:ss",timezone = "UTC")
     private Date updateDate;
 
+    @ManyToOne
+    private Student student;
+
 }
