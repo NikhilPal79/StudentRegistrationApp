@@ -13,14 +13,13 @@ import java.util.UUID;
 @RestController
 public class CourseController {
 
-    private CourseService courseService;
+    private final CourseService courseService;
 
     public CourseController(CourseService courseService) {
         this.courseService = courseService;
     }
 
     /// Adding method
-
     @GetMapping("/course")
     private List<Course> getAll(){
         return courseService.findAll();

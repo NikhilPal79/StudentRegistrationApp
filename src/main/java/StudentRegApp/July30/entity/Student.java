@@ -26,9 +26,8 @@ public class Student {
     private Address address;
 
     @OneToMany(mappedBy = "student",cascade = CascadeType.DETACH)
-    private List<Course> courses;
+    private List<Course> course;
 
-    /*@ManyToMany(cascade = CascadeType.ALL)
-    private List<Order> order;*/
+
 
 }

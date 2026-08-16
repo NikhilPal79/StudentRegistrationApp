@@ -1,6 +1,7 @@
 package StudentRegApp.July30.entity;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 import lombok.Data;
@@ -24,6 +25,7 @@ public class Course {
     private Date updateDate;
 
     @ManyToOne
+    @JsonIgnore
     private Student student;
 
 }

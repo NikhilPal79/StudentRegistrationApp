@@ -28,23 +28,33 @@ public class StudentService {
     /// create student
     public Student create(Student student) {
         ///logic
-        if (student==null) {
+        if (student == null) {
             throw new IllegalArgumentException("Student cannot be null");
-        } else if (student.getFirstName() == null || student.getFirstName().isBlank() || student.getLastName() ==  null) {
-            throw  new RuntimeException("Student first and last name cannot be null");
+        } else if (student.getFirstName() == null || student.getFirstName().isBlank() || student.getLastName() == null) {
+            throw new RuntimeException("Student first and last name cannot be null");
         }///updating logic
-        List<Course> course = new ArrayList<>();
-        if (student.getCourses().size()!=0){
-            for (Course c : student.getCourses()) {
-                Course course1 = courseService.create(c);
-                course.add(course1);
-            }
-        }
-        /// updating date
+        /// set timestamps
         student.setCreateDate(Instant.now());
         student.setUpdateDate(Instant.now());
 
-        return studentRepo.save(student);
+
+///  Handle the courses (if any)
+        List<Course> savedCourses = new ArrayList<>();
+        if (student.getCourse().size()!=0) {
+            for (Course c : student.getCourse()) {
+                Course course1 = courseService.create(c);
+                savedCourses.add(course1);
+            }
+        }
+        student.setCourse(savedCourses);
+///  Save the student first (courses are ignored because cascade = DETACH)
+        Student student1 = studentRepo.save(student);
+        for (Course c1 : student.getCourse()) {
+            c1.setStudent(student);
+            courseService.update(c1);
+        }
+        return student1;
+
     }
 
     /// update student [only existing student ]
