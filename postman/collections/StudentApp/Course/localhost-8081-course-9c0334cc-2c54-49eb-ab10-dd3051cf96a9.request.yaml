@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:8081/course/9c0334cc-2c54-49eb-ab10-dd3051cf96a9
+description: ""
+url: localhost:8081/course/9c0334cc-2c54-49eb-ab10-dd3051cf96a9
+method: GET
+order: 4502450981072419

@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:8080/student/allByName?Name=Nikhil
+url: http://localhost:8080/student/allByName?Name=Nikhil
+method: GET
+queryParams:
+  Name: Nikhil
+auth:
+  type: noauth
+settings: {}
+order: 5000

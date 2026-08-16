@@ -1,0 +1,4 @@
+$kind: collection
+description: ""
+variables:
+  https://reqres.in: Var1

@@ -32,15 +32,13 @@ public class StudentService {
             throw new IllegalArgumentException("Student cannot be null");
         } else if (student.getFirstName() == null || student.getFirstName().isBlank() || student.getLastName() == null) {
             throw new RuntimeException("Student first and last name cannot be null");
-        }///updating logic
-        /// set timestamps
+        }
+/// set timestamps
         student.setCreateDate(Instant.now());
         student.setUpdateDate(Instant.now());
-
-
 ///  Handle the courses (if any)
         List<Course> savedCourses = new ArrayList<>();
-        if (student.getCourse().size()!=0) {
+        if (!student.getCourse().isEmpty()) {
             for (Course c : student.getCourse()) {
                 Course course1 = courseService.create(c);
                 savedCourses.add(course1);

@@ -25,7 +25,7 @@ public class Student {
     @OneToOne(cascade = CascadeType.ALL) /// CASCADE = creating/delete/update student and address same time
     private Address address;
 
-    @OneToMany(mappedBy = "student",cascade = CascadeType.DETACH)
+    @OneToMany(mappedBy = "student",cascade = CascadeType.REMOVE)
     private List<Course> course;
 
 

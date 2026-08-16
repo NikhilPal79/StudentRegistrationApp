@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://localhost:8080/student/update
+url: http://localhost:8080/student/update
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \"id\": 3,\r
+
+    \"firstName\": \"nikhil\",\r
+
+    \"lastName\": \"pal\",\r
+
+    \"phoneNumber\": \"123456789\",\r
+
+    \"email\": \"nik@gmail.com\"\r
+
+    }\r
+
+    \  \r\n"
+settings: {}
+order: 6000

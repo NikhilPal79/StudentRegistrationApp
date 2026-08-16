@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{Base}}/api/register"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"eve.holt@reqres.in\",\r
+
+    \    \"password\": \"pistol\"\r
+
+    }"
+settings: {}
+order: 8000

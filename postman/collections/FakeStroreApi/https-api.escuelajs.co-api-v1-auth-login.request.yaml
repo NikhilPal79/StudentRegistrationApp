@@ -1,0 +1,17 @@
+$kind: http-request
+name: https://api.escuelajs.co/api/v1/auth/login
+url: https://api.escuelajs.co/api/v1/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"john@mail.com\",\r
+
+    \  \"password\": \"changeme\"\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 6000

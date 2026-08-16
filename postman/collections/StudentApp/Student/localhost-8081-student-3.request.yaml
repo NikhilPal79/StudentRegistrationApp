@@ -1,0 +1,40 @@
+$kind: http-request
+name: localhost:8081/student
+description: only email will update as per the codes
+url: localhost:8081/student
+method: PUT
+body:
+  type: json
+  content: |-
+    {
+      "address": {
+        "city": "Patiala",
+        "country": "Berlin",
+        "id": 3,
+        "street": "chinchpokli"
+      },
+      "course": [
+        {
+          "courseName": "AdvancedJava",
+          "creationDate": "2026-08-16 16:28:36",
+          "description": "LearingAdvancedJava",
+          "id": "ae33c340-c1e0-40d3-914b-473ead723299",
+          "updateDate": "2026-08-16 16:28:36"
+        },
+        {
+          "courseName": "AwsS3",
+          "creationDate": "2026-08-16 16:28:36",
+          "description": "LearingAwsS3",
+          "id": "799edb4f-b102-46b7-94c3-d798665ba200",
+          "updateDate": "2026-08-16 16:28:36"
+        }
+      ],
+      "createDate": "2026-08-16 16:28:36",
+      "email": "iop@gmail.COM",
+      "firstName": "nikhil",
+      "id": 1,
+      "lastName": "kumar",
+      "updateDate": "2026-08-16 16:28:36"
+    }
+settings: {}
+order: 4483043012701477

@@ -1,0 +1,19 @@
+$kind: http-request
+name: localhost:8081/course
+description: ""
+url: localhost:8081/course
+method: POST
+body:
+  type: json
+  content: "\r
+
+    \    {\r
+
+    \        \"courseName\": \"Git\",\r
+
+    \        \"description\": \"LearingGit\"\r
+
+    \    }\r
+
+    \r\n"
+order: 4480576720189997

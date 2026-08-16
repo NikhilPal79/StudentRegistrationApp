@@ -1,0 +1,6 @@
+$kind: http-request
+name: New Request
+url: localhost:8081/student
+method: GET
+settings: {}
+order: 2932979008943824

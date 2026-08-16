@@ -1,0 +1,8 @@
+$kind: http-request
+name: https://api.escuelajs.co/api/v1/categories/1
+url: https://api.escuelajs.co/api/v1/categories/1
+method: GET
+auth:
+  type: noauth
+settings: {}
+order: 2000

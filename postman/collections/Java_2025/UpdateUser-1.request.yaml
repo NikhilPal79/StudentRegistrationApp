@@ -1,0 +1,15 @@
+$kind: http-request
+name: UpdateUser
+url: "{{Base}}/api/users/2"
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"morpheus\",\r
+
+    \    \"job\": \"zion resident\"\r
+
+    }"
+settings: {}
+order: 6000

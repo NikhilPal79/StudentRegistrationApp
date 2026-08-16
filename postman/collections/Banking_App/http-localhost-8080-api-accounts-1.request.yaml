@@ -1,0 +1,21 @@
+$kind: http-request
+name: http://localhost:8080/api/accounts/1
+url: http://localhost:8080/api/accounts/2
+method: GET
+body:
+  type: text
+  content: "{\r
+
+    \r
+
+    \    \"Name\": \"NIKHIL\",\r
+
+    \    \"balance\": 1000\r
+
+    \        \r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 2000

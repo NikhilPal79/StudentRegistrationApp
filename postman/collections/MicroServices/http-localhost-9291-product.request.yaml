@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:9291/product
+url: http://localhost:9291/product/1
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"dell\",\r
+
+    \    \"sku\": \"1234545\",\r
+
+    \    \"price\": 5400\r
+
+    }"
+settings: {}
+order: 1000

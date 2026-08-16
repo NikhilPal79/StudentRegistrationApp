@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:8080/student/patch
+url: http://localhost:8080/student/patch
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \        \"id\": 4,\r
+
+    \        \"email\": \"nikhilchpr7@@gmail.com\"\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 4000

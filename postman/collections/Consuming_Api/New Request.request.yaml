@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8080/gituser/fetch?username=atinsingh
+method: GET
+queryParams:
+  username: atinsingh
+settings: {}
+order: 1000

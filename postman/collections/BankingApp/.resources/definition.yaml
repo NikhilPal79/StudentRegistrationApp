@@ -1,0 +1,9 @@
+$kind: collection
+description: ""
+auth:
+  - id: 5ee50802-04e0-4cf7-b438-b694fac3fc46
+    type: basic
+    name: basic auth
+    credentials:
+      username: Username
+      password: e147930d-c099-4448-b4ac-d18acd9adb41

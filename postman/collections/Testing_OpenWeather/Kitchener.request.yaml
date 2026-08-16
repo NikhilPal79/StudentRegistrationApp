@@ -1,0 +1,11 @@
+$kind: http-request
+url: api.openweathermap.org/data/2.5/forecast?lat=43.452969&lon=-80.495064&units=metric&lang=hi&appid=ee2fca5380e2e0d3ab13fa65ee8efb52
+method: GET
+queryParams:
+  lat: "43.452969"
+  lon: "-80.495064"
+  units: metric
+  lang: hi
+  appid: ee2fca5380e2e0d3ab13fa65ee8efb52
+settings: {}
+order: 4000

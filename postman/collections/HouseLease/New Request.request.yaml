@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://localhost:8080/api/students
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"nikhil\",\r
+
+    \    \"surname\" : \"pal\",\r
+
+    \    \"job\" : \"feild tech\"\r
+
+    \r
+
+    }"
+settings: {}
+order: 1000

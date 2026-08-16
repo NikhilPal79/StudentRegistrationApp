@@ -1,0 +1,25 @@
+$kind: http-request
+name: https://fakestoreapi.com/products
+url: https://fakestoreapi.com/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 2589,\r
+
+    \  \"title\": \"Pragra\",\r
+
+    \  \"price\": 0.1,\r
+
+    \  \"description\": \"string\",\r
+
+    \  \"category\": \"string\",\r
+
+    \  \"image\": \"http://example.com\"\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 2000

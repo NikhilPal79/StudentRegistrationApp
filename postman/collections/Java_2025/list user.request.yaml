@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://reqres.in/api/users?page=2
+method: GET
+queryParams:
+  page: "2"
+settings: {}
+order: 1000

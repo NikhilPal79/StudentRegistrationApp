@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:9292/product
+url: http://localhost:9292/product
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"thinkpad\",\r
+
+    \    \"sku\": \"8545\",\r
+
+    \    \"price\": 6600\r
+
+    }"
+settings: {}
+order: 6000

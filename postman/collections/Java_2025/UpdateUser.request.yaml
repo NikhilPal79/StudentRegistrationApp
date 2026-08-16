@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{Base}}/api/users/2"
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"morpheus\",\r
+
+    \    \"job\": \"zion resident\"\r
+
+    }"
+settings: {}
+order: 5000

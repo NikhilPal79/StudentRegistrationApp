@@ -1,0 +1,29 @@
+$kind: http-request
+name: localhost:8081/student
+url: localhost:8081/student
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "firstName": "Mayank",
+        "lastName": "pal",
+        "email": "abc@gmail.COM",
+        "address": {
+            "street": "chamberlin",
+            "city": "brampton",
+            "country": "Canada"
+        },
+        "course": [
+          {
+            "courseName": "python",
+            "description": "LearingPython"
+          },
+          {
+            "courseName": "SpringBoot",
+            "description": "LearingSpringBoot"
+          }
+        ]
+    }
+settings: {}
+order: 4065060388817287

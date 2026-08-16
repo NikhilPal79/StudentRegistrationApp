@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:8081/student/52
+description: ""
+url: localhost:8081/student/52
+method: DELETE
+order: 4503214742989306

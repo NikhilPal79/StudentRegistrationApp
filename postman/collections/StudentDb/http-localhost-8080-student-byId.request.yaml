@@ -1,0 +1,8 @@
+$kind: http-request
+name: http://localhost:8080/student/byId
+url: http://localhost:8080/student/byId?id=5072
+method: GET
+queryParams:
+  id: "5072"
+settings: {}
+order: 3000

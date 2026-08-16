@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://localhost:9292/product
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \r
+
+    \    \"name\": \"vivo\",\r
+
+    \    \"sku\": \"sawerewrew\",\r
+
+    \    \"price\": 1400\r
+
+    \        \r
+
+    }"
+settings: {}
+order: 1000

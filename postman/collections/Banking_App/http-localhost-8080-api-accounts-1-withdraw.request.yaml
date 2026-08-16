@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:8080/api/accounts/1/withdraw
+url: http://localhost:8080/api/accounts/1/withdraw
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"amount\": 2000\r
+
+    \        \r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 4000

@@ -1,0 +1,8 @@
+$kind: http-request
+url: https://api.openweathermap.org/data/2.5/weather?q=patiala&appid=ee2fca5380e2e0d3ab13fa65ee8efb52
+method: GET
+queryParams:
+  q: patiala
+  appid: ee2fca5380e2e0d3ab13fa65ee8efb52
+settings: {}
+order: 1000

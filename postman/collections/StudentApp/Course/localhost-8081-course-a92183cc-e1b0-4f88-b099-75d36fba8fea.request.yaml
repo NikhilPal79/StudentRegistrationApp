@@ -1,0 +1,6 @@
+$kind: http-request
+name: localhost:8081/course/a92183cc-e1b0-4f88-b099-75d36fba8fea
+description: ""
+url: localhost:8081/course/a92183cc-e1b0-4f88-b099-75d36fba8fea
+method: DELETE
+order: 4501884975295245

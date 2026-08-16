@@ -1,0 +1,29 @@
+$kind: http-request
+name: localhost:8081/student/1
+url: localhost:8081/student/1
+method: GET
+body:
+  type: json
+  content: |-
+    {
+        "firstName": "kunal",
+        "lastName": "panday",
+        "email": "lmk@gmail.COM",
+        "address": {
+            "street": "bushnell",
+            "city": "waterloo",
+            "country": "Canada"
+        },
+        "course": [
+          {
+            "courseName": "cloudData",
+            "description": "LearingCloudData"
+          },
+          {
+            "courseName": "Jenkins",
+            "description": "LearingJenkins"
+          }
+        ]
+    }
+settings: {}
+order: 4500578327206450

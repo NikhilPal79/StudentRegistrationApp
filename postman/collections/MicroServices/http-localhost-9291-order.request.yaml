@@ -1,0 +1,35 @@
+$kind: http-request
+name: http://localhost:9291/order
+url: http://localhost:9291/order
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"products\":[\r
+
+    \        {\r
+
+    \          \"name\": \"abc\",\r
+
+    \          \"sku\": \"2345\",\r
+
+    \          \"price\": 4400\r
+
+    \        }\r
+
+    \r
+
+    \    ],\r
+
+    \    \"amount\":5500\r
+
+    \r
+
+    \    \r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 3000

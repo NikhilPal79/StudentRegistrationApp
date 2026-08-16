@@ -1,0 +1,17 @@
+$kind: http-request
+name: https://api.escuelajs.co/api/v1/categories/
+url: https://api.escuelajs.co/api/v1/categories/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"New Category\",\r
+
+    \  \"image\": \"https://placeimg.com/640/480/any\"\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 4000

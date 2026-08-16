@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{Base}}/orders"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: 8c9d9844b5b878ab056abb13ac5d3dbd3d9ac3d6ce5ee9fc0ffb4ec17199d3c5
+settings: {}
+order: 5000

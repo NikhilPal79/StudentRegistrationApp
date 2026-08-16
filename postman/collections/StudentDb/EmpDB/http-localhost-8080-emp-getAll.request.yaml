@@ -1,0 +1,8 @@
+$kind: http-request
+name: http://localhost:8080/emp/getAll
+url: http://localhost:8080/emp/getAll
+method: GET
+auth:
+  type: noauth
+settings: {}
+order: 1000

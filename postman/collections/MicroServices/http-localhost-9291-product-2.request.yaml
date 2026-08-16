@@ -1,0 +1,11 @@
+$kind: http-request
+name: http://localhost:9291/product/2
+url: http://localhost:9292/product/2
+method: GET
+body:
+  type: json
+  content: ""
+auth:
+  type: noauth
+settings: {}
+order: 2000

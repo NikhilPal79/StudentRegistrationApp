@@ -1,0 +1,23 @@
+workspace:
+  id: e2da8dc1-acdd-431c-8e19-6a2226415ed9
+cloudResources:
+  globals:
+    ../postman/globals/workspace.globals.yaml: ce276388-a92a-4058-80fc-d1881c43d6fe
+  collections:
+    ../postman/collections/StudentApp: 43305308-41e7dd9b-9ae2-45d4-b499-4a2e8e10e8b9
+    ../postman/collections/Weather2026July: 43305308-ba7302de-04ab-4d62-94c0-b45fc637737d
+    ../postman/collections/FakeStroreApi: 43305308-75849224-d7be-48a2-913c-c78376e910ef
+    ../postman/collections/JulyLec: 43305308-a26992b0-372a-4214-a162-7c5245eaf9b0
+    ../postman/collections/BankingApp: 43305308-78b7184f-20d4-49dc-9b5b-2c50d8e8cf23
+    ../postman/collections/StudentDb: 43305308-e2bd9442-50ad-4ad5-9d29-267b7f5179e2
+    ../postman/collections/HouseLease: 43305308-d2b3d11d-2a3a-456d-92d0-31c43b0b29e5
+    ../postman/collections/Banking_App: 43305308-8d98ab06-41cb-4c0d-81a8-5410abd303cf
+    ../postman/collections/AOP: 43305308-5cbad7fd-fac8-454e-8566-d5763b583771
+    ../postman/collections/MicroServices: 43305308-6548f359-a64b-4e5d-aaaf-6e2d6bc11cb5
+    ../postman/collections/Relationships: 43305308-b2eb8e00-0280-4389-81ca-4f063c3fe391
+    ../postman/collections/commerce: 43305308-7a3bf55b-237d-4642-a58f-12f906f3b32e
+    ../postman/collections/Consuming_Api: 43305308-dc3390f6-300b-472c-8dbd-52544d2ce5f7
+    ../postman/collections/StudentRestApi: 43305308-6d3bb388-77f0-4970-a193-09b6139b2624
+    ../postman/collections/BookApi: 43305308-dcb5c857-5dce-468d-bff2-9637f6991e19
+    ../postman/collections/Testing_OpenWeather: 43305308-bbf0c79b-da43-4e8a-ad8c-3f8a95fa8e5e
+    ../postman/collections/Java_2025: 43305308-5d1f8392-5e31-4550-8b49-6f0295ad42d8

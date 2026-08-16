@@ -1,0 +1,25 @@
+$kind: http-request
+name: http://localhost:8080/student/getAll
+url: http://localhost:8080/student/getAll
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 1,\r
+
+    \    \"firstName\": \"Manpreet\",\r
+
+    \    \"lastName\": \"kaur\",\r
+
+    \    \"phoneNumber\": \"123456789\",\r
+
+    \    \"email\": \"manpreet@gamil.com\"\r
+
+    \r
+
+    }\r\n"
+auth:
+  type: noauth
+settings: {}
+order: 1000

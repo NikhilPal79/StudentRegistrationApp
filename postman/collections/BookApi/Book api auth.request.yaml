@@ -1,0 +1,14 @@
+$kind: http-request
+url: https://simple-books-api.glitch.me/api-clients/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \   \"clientName\": \"nikhil\",\r
+
+    \   \"clientEmail\": \"nikhil@gmail.com\"\r
+
+    }"
+settings: {}
+order: 9000

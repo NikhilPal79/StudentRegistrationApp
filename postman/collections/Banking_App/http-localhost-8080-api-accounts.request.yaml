@@ -1,0 +1,6 @@
+$kind: http-request
+name: http://localhost:8080/api/accounts
+url: http://localhost:8080/api/accounts
+method: GET
+settings: {}
+order: 5000

@@ -1,0 +1,23 @@
+$kind: http-request
+name: http://localhost:8080/student/delete/1
+url: http://localhost:8080/student/delete/1
+method: DELETE
+body:
+  type: text
+  content: "{\r
+
+    \        \"id\": 7,\r
+
+    \        \"firstName\": \"inaya\",\r
+
+    \        \"lastName\": \"pal\",\r
+
+    \        \"phoneNumber\": \"42878971\",\r
+
+    \        \"email\": \"inayaa@gmail.com\"\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 7000

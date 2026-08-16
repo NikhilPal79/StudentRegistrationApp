@@ -1,0 +1,25 @@
+$kind: http-request
+name: http://localhost:8080/student/create
+url: http://localhost:8080/student/create
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"firstName\":\"harpreet\",\r
+
+    \    \"lastName\":\"kaur\",\r
+
+    \    \"phoneNumber\":\"4512412563\",\r
+
+    \    \"email\":\"harpreet@gmail.com\"\r
+
+    \r
+
+    \r
+
+    \r
+
+    }\r\n"
+settings: {}
+order: 5000

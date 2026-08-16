@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:9291/order/2
+url: http://localhost:9291/order/1
+method: GET
+body:
+  type: text
+  content: "{\r
+
+    \    \"name\": \"samsung\",\r
+
+    \    \"sku\": \"12345\",\r
+
+    \    \"price\": 4400\r
+
+    }"
+auth:
+  type: noauth
+settings: {}
+order: 4000

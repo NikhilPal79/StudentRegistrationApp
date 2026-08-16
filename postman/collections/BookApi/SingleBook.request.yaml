@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{Base}}//books/:bookId"
+method: GET
+pathVariables:
+  bookId: "2"
+settings: {}
+order: 3000

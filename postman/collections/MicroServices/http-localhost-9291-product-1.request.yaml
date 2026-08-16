@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:9291/product
+url: http://localhost:9291/product
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"samsung\",\r
+
+    \    \"sku\": \"334545\",\r
+
+    \    \"price\": 6400\r
+
+    }"
+settings: {}
+order: 5000

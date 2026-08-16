@@ -1,0 +1,29 @@
+$kind: http-request
+name: localhost:8081/student
+url: localhost:8081/student
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "firstName": "NIKHIL",
+        "lastName": "SHARMA",
+        "email": "xyz@gmail.COM",
+        "address": {
+            "street": "BlockLine",
+            "city": "Cambridge",
+            "country": "Canada"
+        },
+        "course": [
+          {
+            "courseName": "Java",
+            "description": "LearingJava"
+          },
+          {
+            "courseName": "Aws",
+            "description": "LearingAws"
+          }
+        ]
+    }
+settings: {}
+order: 3073568947128588

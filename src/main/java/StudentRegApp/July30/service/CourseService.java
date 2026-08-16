@@ -56,7 +56,7 @@ public class CourseService {
 
 /// getting course by id
     public Course findById(UUID id) {
-        return courseRepo.findById(UUID.randomUUID()).orElseThrow( () -> new RuntimeException("Course not found"));
+        return courseRepo.findById(id).orElseThrow( () -> new RuntimeException("Course not found"));
     }
 /// deleting course by id
     public Course deleteById(UUID id) {
