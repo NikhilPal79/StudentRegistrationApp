@@ -1,0 +1,16 @@
+$kind: http-request
+name: New Request
+url: localhost:8081/college
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"collegeId\": \"1\",\r
+
+    \    \"collegeName\": \"Lambton\",\r
+
+    \    \"collegeLocation\": \"Cambridge\"\r
+
+    \    }"
+order: 3200186575914259

@@ -28,6 +28,9 @@ public class Student {
     @OneToMany(mappedBy = "student",cascade = CascadeType.REMOVE)
     private List<Course> course;
 
+    @ManyToMany(cascade = CascadeType.DETACH)
+    private List<College> colleges;
+
 
 
 }

@@ -1,0 +1,14 @@
+$kind: http-request
+name: New Request
+url: localhost:8081/college
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \        \"collegeName\": \"Conestoga-Kitchener\",\r
+
+    \        \"collegeLocation\": \"Kitchener\"\r
+
+    \    }"
+order: 387804499046710

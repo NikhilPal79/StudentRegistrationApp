@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: localhost:8081/college/2
+method: DELETE
+order: 4392357939188931

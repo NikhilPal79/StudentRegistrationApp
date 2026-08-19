@@ -22,7 +22,7 @@ public class CourseService {
     
     /// logic
     /// getting all courses
-    public List<Course> findAll() {
+    public List<Course> findAll()    {
         return courseRepo.findAll();
     }
 /// creating course

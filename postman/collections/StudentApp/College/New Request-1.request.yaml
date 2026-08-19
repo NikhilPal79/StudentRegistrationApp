@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: localhost:8081/college
+method: GET
+order: 299913765781571
