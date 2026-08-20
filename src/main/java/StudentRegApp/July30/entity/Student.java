@@ -31,6 +31,17 @@ public class Student {
     @ManyToMany(cascade = CascadeType.DETACH)
     private List<College> colleges;
 
+    /*
+    CascadeType
+    1. ALL []
+    2. PERSIST [SAVE CHILD AND PARENT BOTH @SAME TIME ]
+    3. MERGE [UPDATE CHILD AND PARENT BOTH @SAME TIME ]
+    4. REMOVE [DELETE CHILD AND PARENT BOTH @SAME TIME ]
+    5. REFRESH []
+    6. DETACH [DETECH CHILD FROM PARENT ]
+    *  /
+     */
+
 
 
 }
